@@ -1,0 +1,15 @@
+# Python 虛擬環境與快取
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 個人本機設定（視窗位置與偏好）
+config.json
+
+# 編輯器與系統暫存檔
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
